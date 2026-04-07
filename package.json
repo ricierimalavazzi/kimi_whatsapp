@@ -1,0 +1,17 @@
+{
+  "name": "kimi-agente-whatsapp",
+  "version": "1.0.0",
+  "description": "Agente de suporte WhatsApp com IA — ativação manual START/STOP",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "whatsapp-web.js": "^1.23.0",
+    "qrcode": "^1.5.4",
+    "node-fetch": "^3.3.2",
+    "node-telegram-bot-api": "^0.66.0",
+    "dotenv": "^16.4.5"
+  }
+}

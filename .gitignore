@@ -1,0 +1,22 @@
+# Dependências
+node_modules/
+
+# Variáveis de ambiente (contém chaves de API)
+.env
+
+# Sessão do WhatsApp (gerada automaticamente ao escanear QR)
+wa_session/
+
+# Dados de runtime gerados na VPS (knowledge persistido, etc.)
+data/
+
+# Base de conhecimento — incluída no repo com valores padrão
+# knowledge.json  ← NÃO ignorar, precisa existir no container
+
+# Logs
+*.log
+npm-debug.log*
+
+# Sistema operacional
+.DS_Store
+Thumbs.db

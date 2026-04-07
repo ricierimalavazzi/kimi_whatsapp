@@ -1,0 +1,19 @@
+services:
+  kimi-agente:
+    build: .
+    container_name: kimi-agente-whatsapp
+    restart: unless-stopped
+    ports:
+      - "3013:3013"
+    volumes:
+      - ./wa_session:/app/wa_session    # Sessão do WhatsApp (persistente)
+      - ./data:/app/data                # Chaves + knowledge (persistente)
+    environment:
+      - NODE_ENV=production
+      - PORT=3013
+      # As chaves abaixo são configuradas pelo dashboard ⚙️ e salvas em /data/
+      # Ou defina aqui diretamente:
+      # - GROQ_API_KEY=sua_chave_aqui
+      # - TELEGRAM_BOT_TOKEN=seu_token_aqui
+      # - TELEGRAM_CHAT_ID=seu_chat_id_aqui
+    shm_size: "512mb"
